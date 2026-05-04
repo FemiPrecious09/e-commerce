@@ -1,0 +1,35 @@
+# 🛒 E-Commerce Backend API
+
+## 📌 Description
+A RESTful API for an e-commerce/social-style platform built with Node.js and Express.  
+Supports authentication, posts, likes, comments, follow system, and admin controls.
+
+---
+
+## 🚀 Features
+- JWT Authentication (Login/Register/Logout)
+- Cookie-based auth
+- Create / Delete Posts
+- Like & Unlike Posts
+- Comment on Posts
+- Follow / Unfollow Users
+- User Feed
+- Admin Stats
+- Pagination & Sorting
+
+---
+
+## 🛠️ Tech Stack
+- Node.js
+- Express
+- JWT
+- bcryptjs
+- Cookie-parser
+
+---
+
+## ⚙️ Installation
+```bash
+git clone <your-repo>
+cd backend
+npm install
